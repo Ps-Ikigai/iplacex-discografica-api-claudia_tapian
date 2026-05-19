@@ -1,2 +1,1 @@
-# iplacex-discografica-api-claudia_tapian
-examen
+API REST Spring para administración de discografías favoritas de empleados de IPLACEX
